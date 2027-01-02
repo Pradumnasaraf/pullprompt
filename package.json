@@ -29,15 +29,15 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "@google/genai": "^3.7.0"
+    "@google/genai": "^3.12.0"
   },
   "type": "module",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@vercel/ncc": "^0.45.0",
-    "globals": "^17.15.0",
+    "@vercel/ncc": "^0.45.1",
+    "globals": "^17.15.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
-    "prettier": "^3.10.2"
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3"
   }
 }
